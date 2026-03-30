@@ -1,0 +1,2459 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<script src="chrome-extension://nimlmejbmnecnaghgmbahmbaddhjbecg/libs/extend-native-history-api.js"></script>
+<script src="chrome-extension://nimlmejbmnecnaghgmbahmbaddhjbecg/libs/requests.js"></script>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frekao | Fresca vibra en cada mordida</title>
+  <meta name="description"
+    content="Frekao es una marca de postres tropicales en Santo Domingo Este. Helados artesanales llenos de frescura, sabor y vibras caribeñas.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script bis_use="true" type="text/javascript" charset="utf-8"
+    data-bis-config="[&quot;facebook.com/&quot;,&quot;twitter.com/&quot;,&quot;youtube-nocookie.com/embed/&quot;,&quot;//vk.com/&quot;,&quot;//www.vk.com/&quot;,&quot;linkedin.com/&quot;,&quot;//www.linkedin.com/&quot;,&quot;//instagram.com/&quot;,&quot;//www.instagram.com/&quot;,&quot;//www.google.com/recaptcha/api2/&quot;,&quot;//hangouts.google.com/webchat/&quot;,&quot;//www.google.com/calendar/&quot;,&quot;//www.google.com/maps/embed&quot;,&quot;spotify.com/&quot;,&quot;soundcloud.com/&quot;,&quot;//player.vimeo.com/&quot;,&quot;//disqus.com/&quot;,&quot;//tgwidget.com/&quot;,&quot;//js.driftt.com/&quot;,&quot;friends2follow.com&quot;,&quot;/widget&quot;,&quot;login&quot;,&quot;//video.bigmir.net/&quot;,&quot;blogger.com&quot;,&quot;//smartlock.google.com/&quot;,&quot;//keep.google.com/&quot;,&quot;/web.tolstoycomments.com/&quot;,&quot;moz-extension://&quot;,&quot;chrome-extension://&quot;,&quot;/auth/&quot;,&quot;//analytics.google.com/&quot;,&quot;adclarity.com&quot;,&quot;paddle.com/checkout&quot;,&quot;hcaptcha.com&quot;,&quot;recaptcha.net&quot;,&quot;2captcha.com&quot;,&quot;accounts.google.com&quot;,&quot;www.google.com/shopping/customerreviews&quot;,&quot;buy.tinypass.com&quot;,&quot;gstatic.com&quot;,&quot;secureir.ebaystatic.com&quot;,&quot;docs.google.com&quot;,&quot;contacts.google.com&quot;,&quot;github.com&quot;,&quot;mail.google.com&quot;,&quot;chat.google.com&quot;,&quot;audio.xpleer.com&quot;,&quot;keepa.com&quot;,&quot;static.xx.fbcdn.net&quot;,&quot;sas.selleramp.com&quot;,&quot;1plus1.video&quot;,&quot;console.googletagservices.com&quot;,&quot;//lnkd.demdex.net/&quot;,&quot;//radar.cedexis.com/&quot;,&quot;//li.protechts.net/&quot;,&quot;challenges.cloudflare.com/&quot;,&quot;ogs.google.com&quot;,&quot;//www.ukrnafta.com/data/map/&quot;,&quot;//maps.google.com/maps&quot;,&quot;//www.openstreetmap.org/export/embed.html&quot;,&quot;//www.google.com/maps/d/u/3/embed&quot;]"
+    data-dynamic-id="d19f5cce-0d70-4e7d-95cf-b1b362ee19d6"
+    src="chrome-extension://jckkfbfmofganecnnpfndfjifnimpcel/executors/200.js"></script>
+  <script bis_use="true" type="text/javascript" charset="utf-8" nonce=""
+    data-dynamic-id="d19f5cce-0d70-4e7d-95cf-b1b362ee19d6"
+    src="chrome-extension://jckkfbfmofganecnnpfndfjifnimpcel/executors/101.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand-orange': '#FF8A00',
+            'brand-yellow': '#FFC107',
+            'brand-pink': '#FF4B72',
+            'brand-white': '#FAFAFA',
+            'brand-dark': '#1A1A1A'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Outfit', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Outfit:wght@500;700;800&amp;display=swap"
+    rel="stylesheet">
+  <style>
+    *,
+    ::before,
+    ::after {
+      --tw-border-spacing-x: 0;
+      --tw-border-spacing-y: 0;
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-rotate: 0;
+      --tw-skew-x: 0;
+      --tw-skew-y: 0;
+      --tw-scale-x: 1;
+      --tw-scale-y: 1;
+      --tw-pan-x: ;
+      --tw-pan-y: ;
+      --tw-pinch-zoom: ;
+      --tw-scroll-snap-strictness: proximity;
+      --tw-gradient-from-position: ;
+      --tw-gradient-via-position: ;
+      --tw-gradient-to-position: ;
+      --tw-ordinal: ;
+      --tw-slashed-zero: ;
+      --tw-numeric-figure: ;
+      --tw-numeric-spacing: ;
+      --tw-numeric-fraction: ;
+      --tw-ring-inset: ;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-color: rgb(59 130 246 / 0.5);
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-colored: 0 0 #0000;
+      --tw-blur: ;
+      --tw-brightness: ;
+      --tw-contrast: ;
+      --tw-grayscale: ;
+      --tw-hue-rotate: ;
+      --tw-invert: ;
+      --tw-saturate: ;
+      --tw-sepia: ;
+      --tw-drop-shadow: ;
+      --tw-backdrop-blur: ;
+      --tw-backdrop-brightness: ;
+      --tw-backdrop-contrast: ;
+      --tw-backdrop-grayscale: ;
+      --tw-backdrop-hue-rotate: ;
+      --tw-backdrop-invert: ;
+      --tw-backdrop-opacity: ;
+      --tw-backdrop-saturate: ;
+      --tw-backdrop-sepia: ;
+      --tw-contain-size: ;
+      --tw-contain-layout: ;
+      --tw-contain-paint: ;
+      --tw-contain-style:
+    }
+
+    ::backdrop {
+      --tw-border-spacing-x: 0;
+      --tw-border-spacing-y: 0;
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-rotate: 0;
+      --tw-skew-x: 0;
+      --tw-skew-y: 0;
+      --tw-scale-x: 1;
+      --tw-scale-y: 1;
+      --tw-pan-x: ;
+      --tw-pan-y: ;
+      --tw-pinch-zoom: ;
+      --tw-scroll-snap-strictness: proximity;
+      --tw-gradient-from-position: ;
+      --tw-gradient-via-position: ;
+      --tw-gradient-to-position: ;
+      --tw-ordinal: ;
+      --tw-slashed-zero: ;
+      --tw-numeric-figure: ;
+      --tw-numeric-spacing: ;
+      --tw-numeric-fraction: ;
+      --tw-ring-inset: ;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-color: rgb(59 130 246 / 0.5);
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-colored: 0 0 #0000;
+      --tw-blur: ;
+      --tw-brightness: ;
+      --tw-contrast: ;
+      --tw-grayscale: ;
+      --tw-hue-rotate: ;
+      --tw-invert: ;
+      --tw-saturate: ;
+      --tw-sepia: ;
+      --tw-drop-shadow: ;
+      --tw-backdrop-blur: ;
+      --tw-backdrop-brightness: ;
+      --tw-backdrop-contrast: ;
+      --tw-backdrop-grayscale: ;
+      --tw-backdrop-hue-rotate: ;
+      --tw-backdrop-invert: ;
+      --tw-backdrop-opacity: ;
+      --tw-backdrop-saturate: ;
+      --tw-backdrop-sepia: ;
+      --tw-contain-size: ;
+      --tw-contain-layout: ;
+      --tw-contain-paint: ;
+      --tw-contain-style:
+    }
+
+    /* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */
+    *,
+    ::after,
+    ::before {
+      box-sizing: border-box;
+      border-width: 0;
+      border-style: solid;
+      border-color: #e5e7eb
+    }
+
+    ::after,
+    ::before {
+      --tw-content: ''
+    }
+
+    :host,
+    html {
+      line-height: 1.5;
+      -webkit-text-size-adjust: 100%;
+      -moz-tab-size: 4;
+      tab-size: 4;
+      font-family: Inter, system-ui, sans-serif;
+      font-feature-settings: normal;
+      font-variation-settings: normal;
+      -webkit-tap-highlight-color: transparent
+    }
+
+    body {
+      margin: 0;
+      line-height: inherit
+    }
+
+    hr {
+      height: 0;
+      color: inherit;
+      border-top-width: 1px
+    }
+
+    abbr:where([title]) {
+      -webkit-text-decoration: underline dotted;
+      text-decoration: underline dotted
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-size: inherit;
+      font-weight: inherit
+    }
+
+    a {
+      color: inherit;
+      text-decoration: inherit
+    }
+
+    b,
+    strong {
+      font-weight: bolder
+    }
+
+    code,
+    kbd,
+    pre,
+    samp {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-feature-settings: normal;
+      font-variation-settings: normal;
+      font-size: 1em
+    }
+
+    small {
+      font-size: 80%
+    }
+
+    sub,
+    sup {
+      font-size: 75%;
+      line-height: 0;
+      position: relative;
+      vertical-align: baseline
+    }
+
+    sub {
+      bottom: -.25em
+    }
+
+    sup {
+      top: -.5em
+    }
+
+    table {
+      text-indent: 0;
+      border-color: inherit;
+      border-collapse: collapse
+    }
+
+    button,
+    input,
+    optgroup,
+    select,
+    textarea {
+      font-family: inherit;
+      font-feature-settings: inherit;
+      font-variation-settings: inherit;
+      font-size: 100%;
+      font-weight: inherit;
+      line-height: inherit;
+      letter-spacing: inherit;
+      color: inherit;
+      margin: 0;
+      padding: 0
+    }
+
+    button,
+    select {
+      text-transform: none
+    }
+
+    button,
+    input:where([type=button]),
+    input:where([type=reset]),
+    input:where([type=submit]) {
+      -webkit-appearance: button;
+      appearance: inherit;
+      background-color: transparent;
+      background-image: none
+    }
+
+    :-moz-focusring {
+      outline: auto
+    }
+
+    :-moz-ui-invalid {
+      box-shadow: none
+    }
+
+    progress {
+      vertical-align: baseline
+    }
+
+    ::-webkit-inner-spin-button,
+    ::-webkit-outer-spin-button {
+      height: auto
+    }
+
+    [type=search] {
+      -webkit-appearance: textfield;
+      appearance: inherit;
+      outline-offset: -2px
+    }
+
+    ::-webkit-search-decoration {
+      -webkit-appearance: none
+    }
+
+    ::-webkit-file-upload-button {
+      -webkit-appearance: button;
+      font: inherit
+    }
+
+    summary {
+      display: list-item
+    }
+
+    blockquote,
+    dd,
+    dl,
+    figure,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    hr,
+    p,
+    pre {
+      margin: 0
+    }
+
+    fieldset {
+      margin: 0;
+      padding: 0
+    }
+
+    legend {
+      padding: 0
+    }
+
+    menu,
+    ol,
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0
+    }
+
+    dialog {
+      padding: 0
+    }
+
+    textarea {
+      resize: vertical
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      opacity: 1;
+      color: #9ca3af
+    }
+
+    [role=button],
+    button {
+      cursor: pointer
+    }
+
+    :disabled {
+      cursor: default
+    }
+
+    audio,
+    canvas,
+    embed,
+    iframe,
+    img,
+    object,
+    svg,
+    video {
+      display: block;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto
+    }
+
+    [hidden]:where(:not([hidden=until-found])) {
+      display: none
+    }
+
+    .fixed {
+      position: fixed
+    }
+
+    .absolute {
+      position: absolute
+    }
+
+    .relative {
+      position: relative
+    }
+
+    .inset-0 {
+      inset: 0px
+    }
+
+    .-bottom-6 {
+      bottom: -1.5rem
+    }
+
+    .-left-6 {
+      left: -1.5rem
+    }
+
+    .-right-6 {
+      right: -1.5rem
+    }
+
+    .-top-6 {
+      top: -1.5rem
+    }
+
+    .bottom-0 {
+      bottom: 0px
+    }
+
+    .bottom-6 {
+      bottom: 1.5rem
+    }
+
+    .left-0 {
+      left: 0px
+    }
+
+    .right-0 {
+      right: 0px
+    }
+
+    .right-6 {
+      right: 1.5rem
+    }
+
+    .top-0 {
+      top: 0px
+    }
+
+    .bottom-1\.5 {
+      bottom: 0.375rem
+    }
+
+    .right-1\.5 {
+      right: 0.375rem
+    }
+
+    .z-0 {
+      z-index: 0
+    }
+
+    .z-10 {
+      z-index: 10
+    }
+
+    .z-50 {
+      z-index: 50
+    }
+
+    .z-\[9999\] {
+      z-index: 9999
+    }
+
+    .order-1 {
+      order: 1
+    }
+
+    .order-2 {
+      order: 2
+    }
+
+    .mx-auto {
+      margin-left: auto;
+      margin-right: auto
+    }
+
+    .mb-10 {
+      margin-bottom: 2.5rem
+    }
+
+    .mb-12 {
+      margin-bottom: 3rem
+    }
+
+    .mb-16 {
+      margin-bottom: 4rem
+    }
+
+    .mb-2 {
+      margin-bottom: 0.5rem
+    }
+
+    .mb-4 {
+      margin-bottom: 1rem
+    }
+
+    .mb-6 {
+      margin-bottom: 1.5rem
+    }
+
+    .mb-8 {
+      margin-bottom: 2rem
+    }
+
+    .mt-6 {
+      margin-top: 1.5rem
+    }
+
+    .mt-8 {
+      margin-top: 2rem
+    }
+
+    .ml-4 {
+      margin-left: 1rem
+    }
+
+    .block {
+      display: block
+    }
+
+    .flex {
+      display: flex
+    }
+
+    .inline-flex {
+      display: inline-flex
+    }
+
+    .grid {
+      display: grid
+    }
+
+    .hidden {
+      display: none
+    }
+
+    .aspect-square {
+      aspect-ratio: 1 / 1
+    }
+
+    .h-10 {
+      height: 2.5rem
+    }
+
+    .h-12 {
+      height: 3rem
+    }
+
+    .h-16 {
+      height: 4rem
+    }
+
+    .h-20 {
+      height: 5rem
+    }
+
+    .h-24 {
+      height: 6rem
+    }
+
+    .h-32 {
+      height: 8rem
+    }
+
+    .h-4 {
+      height: 1rem
+    }
+
+    .h-5 {
+      height: 1.25rem
+    }
+
+    .h-6 {
+      height: 1.5rem
+    }
+
+    .h-64 {
+      height: 16rem
+    }
+
+    .h-8 {
+      height: 2rem
+    }
+
+    .h-\[600px\] {
+      height: 600px
+    }
+
+    .h-\[800px\] {
+      height: 800px
+    }
+
+    .h-full {
+      height: 100%
+    }
+
+    .h-px {
+      height: 1px
+    }
+
+    .min-h-\[300px\] {
+      min-height: 300px
+    }
+
+    .w-10 {
+      width: 2.5rem
+    }
+
+    .w-12 {
+      width: 3rem
+    }
+
+    .w-16 {
+      width: 4rem
+    }
+
+    .w-20 {
+      width: 5rem
+    }
+
+    .w-24 {
+      width: 6rem
+    }
+
+    .w-32 {
+      width: 8rem
+    }
+
+    .w-4 {
+      width: 1rem
+    }
+
+    .w-5 {
+      width: 1.25rem
+    }
+
+    .w-6 {
+      width: 1.5rem
+    }
+
+    .w-8 {
+      width: 2rem
+    }
+
+    .w-\[600px\] {
+      width: 600px
+    }
+
+    .w-\[800px\] {
+      width: 800px
+    }
+
+    .w-full {
+      width: 100%
+    }
+
+    .max-w-2xl {
+      max-width: 42rem
+    }
+
+    .max-w-3xl {
+      max-width: 48rem
+    }
+
+    .max-w-4xl {
+      max-width: 56rem
+    }
+
+    .max-w-7xl {
+      max-width: 80rem
+    }
+
+    .flex-shrink-0 {
+      flex-shrink: 0
+    }
+
+    .shrink-0 {
+      flex-shrink: 0
+    }
+
+    .flex-grow {
+      flex-grow: 1
+    }
+
+    .-translate-x-1\/4 {
+      --tw-translate-x: -25%;
+      transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+    }
+
+    .-translate-y-1\/4 {
+      --tw-translate-y: -25%;
+      transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+    }
+
+    .translate-x-1\/4 {
+      --tw-translate-x: 25%;
+      transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+    }
+
+    .translate-y-1\/4 {
+      --tw-translate-y: 25%;
+      transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+    }
+
+    .transform {
+      transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+    }
+
+    .cursor-pointer {
+      cursor: pointer
+    }
+
+    .grid-cols-1 {
+      grid-template-columns: repeat(1, minmax(0, 1fr))
+    }
+
+    .grid-cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .flex-col {
+      flex-direction: column
+    }
+
+    .items-start {
+      align-items: flex-start
+    }
+
+    .items-center {
+      align-items: center
+    }
+
+    .justify-center {
+      justify-content: center
+    }
+
+    .justify-between {
+      justify-content: space-between
+    }
+
+    .gap-1 {
+      gap: 0.25rem
+    }
+
+    .gap-12 {
+      gap: 3rem
+    }
+
+    .gap-16 {
+      gap: 4rem
+    }
+
+    .gap-2 {
+      gap: 0.5rem
+    }
+
+    .gap-3 {
+      gap: 0.75rem
+    }
+
+    .gap-4 {
+      gap: 1rem
+    }
+
+    .gap-6 {
+      gap: 1.5rem
+    }
+
+    .gap-8 {
+      gap: 2rem
+    }
+
+    .space-x-8> :not([hidden])~ :not([hidden]) {
+      --tw-space-x-reverse: 0;
+      margin-right: calc(2rem * var(--tw-space-x-reverse));
+      margin-left: calc(2rem * calc(1 - var(--tw-space-x-reverse)))
+    }
+
+    .space-y-1> :not([hidden])~ :not([hidden]) {
+      --tw-space-y-reverse: 0;
+      margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));
+      margin-bottom: calc(0.25rem * var(--tw-space-y-reverse))
+    }
+
+    .space-y-20> :not([hidden])~ :not([hidden]) {
+      --tw-space-y-reverse: 0;
+      margin-top: calc(5rem * calc(1 - var(--tw-space-y-reverse)));
+      margin-bottom: calc(5rem * var(--tw-space-y-reverse))
+    }
+
+    .space-y-4> :not([hidden])~ :not([hidden]) {
+      --tw-space-y-reverse: 0;
+      margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+      margin-bottom: calc(1rem * var(--tw-space-y-reverse))
+    }
+
+    .overflow-hidden {
+      overflow: hidden
+    }
+
+    .overflow-x-hidden {
+      overflow-x: hidden
+    }
+
+    .scroll-smooth {
+      scroll-behavior: smooth
+    }
+
+    .rounded-2xl {
+      border-radius: 1rem
+    }
+
+    .rounded-3xl {
+      border-radius: 1.5rem
+    }
+
+    .rounded-\[2\.5rem\] {
+      border-radius: 2.5rem
+    }
+
+    .rounded-full {
+      border-radius: 9999px
+    }
+
+    .rounded-xl {
+      border-radius: 0.75rem
+    }
+
+    .border {
+      border-width: 1px
+    }
+
+    .border-2 {
+      border-width: 2px
+    }
+
+    .border-0 {
+      border-width: 0px
+    }
+
+    .border-b {
+      border-bottom-width: 1px
+    }
+
+    .border-t {
+      border-top-width: 1px
+    }
+
+    .border-gray-100 {
+      --tw-border-opacity: 1;
+      border-color: rgb(243 244 246 / var(--tw-border-opacity, 1))
+    }
+
+    .border-gray-200 {
+      --tw-border-opacity: 1;
+      border-color: rgb(229 231 235 / var(--tw-border-opacity, 1))
+    }
+
+    .border-white {
+      --tw-border-opacity: 1;
+      border-color: rgb(255 255 255 / var(--tw-border-opacity, 1))
+    }
+
+    .border-white\/10 {
+      border-color: rgb(255 255 255 / 0.1)
+    }
+
+    .border-white\/20 {
+      border-color: rgb(255 255 255 / 0.2)
+    }
+
+    .border-white\/50 {
+      border-color: rgb(255 255 255 / 0.5)
+    }
+
+    .bg-\[\#FA0050\] {
+      --tw-bg-opacity: 1;
+      background-color: rgb(250 0 80 / var(--tw-bg-opacity, 1))
+    }
+
+    .bg-brand-dark {
+      --tw-bg-opacity: 1;
+      background-color: rgb(26 26 26 / var(--tw-bg-opacity, 1))
+    }
+
+    .bg-brand-orange {
+      --tw-bg-opacity: 1;
+      background-color: rgb(255 138 0 / var(--tw-bg-opacity, 1))
+    }
+
+    .bg-brand-pink\/20 {
+      background-color: rgb(255 75 114 / 0.2)
+    }
+
+    .bg-brand-white {
+      --tw-bg-opacity: 1;
+      background-color: rgb(250 250 250 / var(--tw-bg-opacity, 1))
+    }
+
+    .bg-brand-yellow\/20 {
+      background-color: rgb(255 193 7 / 0.2)
+    }
+
+    .bg-gray-100 {
+      --tw-bg-opacity: 1;
+      background-color: rgb(243 244 246 / var(--tw-bg-opacity, 1))
+    }
+
+    .bg-gray-200 {
+      --tw-bg-opacity: 1;
+      background-color: rgb(229 231 235 / var(--tw-bg-opacity, 1))
+    }
+
+    .bg-gray-50 {
+      --tw-bg-opacity: 1;
+      background-color: rgb(249 250 251 / var(--tw-bg-opacity, 1))
+    }
+
+    .bg-orange-100 {
+      --tw-bg-opacity: 1;
+      background-color: rgb(255 237 213 / var(--tw-bg-opacity, 1))
+    }
+
+    .bg-pink-100 {
+      --tw-bg-opacity: 1;
+      background-color: rgb(252 231 243 / var(--tw-bg-opacity, 1))
+    }
+
+    .bg-white {
+      --tw-bg-opacity: 1;
+      background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1))
+    }
+
+    .bg-white\/30 {
+      background-color: rgb(255 255 255 / 0.3)
+    }
+
+    .bg-white\/40 {
+      background-color: rgb(255 255 255 / 0.4)
+    }
+
+    .bg-white\/5 {
+      background-color: rgb(255 255 255 / 0.05)
+    }
+
+    .bg-white\/70 {
+      background-color: rgb(255 255 255 / 0.7)
+    }
+
+    .bg-white\/95 {
+      background-color: rgb(255 255 255 / 0.95)
+    }
+
+    .bg-yellow-100 {
+      --tw-bg-opacity: 1;
+      background-color: rgb(254 249 195 / var(--tw-bg-opacity, 1))
+    }
+
+    .bg-\[url\(\'data\:image\/svg\+xml\;base64\2c PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI\+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9IiNmZmYiLz48L3N2Zz4\=\'\)\] {
+      background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9IiNmZmYiLz48L3N2Zz4=')
+    }
+
+    .bg-gradient-to-br {
+      background-image: linear-gradient(to bottom right, var(--tw-gradient-stops))
+    }
+
+    .bg-gradient-to-r {
+      background-image: linear-gradient(to right, var(--tw-gradient-stops))
+    }
+
+    .bg-gradient-to-tr {
+      background-image: linear-gradient(to top right, var(--tw-gradient-stops))
+    }
+
+    .from-brand-orange {
+      --tw-gradient-from: #FF8A00 var(--tw-gradient-from-position);
+      --tw-gradient-to: rgb(255 138 0 / 0) var(--tw-gradient-to-position);
+      --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+    }
+
+    .from-brand-pink\/20 {
+      --tw-gradient-from: rgb(255 75 114 / 0.2) var(--tw-gradient-from-position);
+      --tw-gradient-to: rgb(255 75 114 / 0) var(--tw-gradient-to-position);
+      --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+    }
+
+    .from-brand-yellow\/20 {
+      --tw-gradient-from: rgb(255 193 7 / 0.2) var(--tw-gradient-from-position);
+      --tw-gradient-to: rgb(255 193 7 / 0) var(--tw-gradient-to-position);
+      --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+    }
+
+    .from-brand-yellow\/30 {
+      --tw-gradient-from: rgb(255 193 7 / 0.3) var(--tw-gradient-from-position);
+      --tw-gradient-to: rgb(255 193 7 / 0) var(--tw-gradient-to-position);
+      --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+    }
+
+    .from-orange-50 {
+      --tw-gradient-from: #fff7ed var(--tw-gradient-from-position);
+      --tw-gradient-to: rgb(255 247 237 / 0) var(--tw-gradient-to-position);
+      --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+    }
+
+    .from-indigo-900\/40 {
+      --tw-gradient-from: rgb(49 46 129 / 0.4) var(--tw-gradient-from-position);
+      --tw-gradient-to: rgb(49 46 129 / 0) var(--tw-gradient-to-position);
+      --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+    }
+
+    .to-brand-orange\/20 {
+      --tw-gradient-to: rgb(255 138 0 / 0.2) var(--tw-gradient-to-position)
+    }
+
+    .to-brand-pink {
+      --tw-gradient-to: #FF4B72 var(--tw-gradient-to-position)
+    }
+
+    .to-pink-50 {
+      --tw-gradient-to: #fdf2f8 var(--tw-gradient-to-position)
+    }
+
+    .to-transparent {
+      --tw-gradient-to: transparent var(--tw-gradient-to-position)
+    }
+
+    .to-slate-900\/30 {
+      --tw-gradient-to: rgb(15 23 42 / 0.3) var(--tw-gradient-to-position)
+    }
+
+    .bg-clip-text {
+      -webkit-background-clip: text;
+      background-clip: text
+    }
+
+    .fill-brand-yellow {
+      fill: #FFC107
+    }
+
+    .p-2 {
+      padding: 0.5rem
+    }
+
+    .p-4 {
+      padding: 1rem
+    }
+
+    .p-6 {
+      padding: 1.5rem
+    }
+
+    .p-8 {
+      padding: 2rem
+    }
+
+    .p-3 {
+      padding: 0.75rem
+    }
+
+    .px-3 {
+      padding-left: 0.75rem;
+      padding-right: 0.75rem
+    }
+
+    .px-4 {
+      padding-left: 1rem;
+      padding-right: 1rem
+    }
+
+    .px-6 {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem
+    }
+
+    .px-8 {
+      padding-left: 2rem;
+      padding-right: 2rem
+    }
+
+    .py-2 {
+      padding-top: 0.5rem;
+      padding-bottom: 0.5rem
+    }
+
+    .py-2\.5 {
+      padding-top: 0.625rem;
+      padding-bottom: 0.625rem
+    }
+
+    .py-20 {
+      padding-top: 5rem;
+      padding-bottom: 5rem
+    }
+
+    .py-24 {
+      padding-top: 6rem;
+      padding-bottom: 6rem
+    }
+
+    .py-3 {
+      padding-top: 0.75rem;
+      padding-bottom: 0.75rem
+    }
+
+    .py-4 {
+      padding-top: 1rem;
+      padding-bottom: 1rem
+    }
+
+    .px-2 {
+      padding-left: 0.5rem;
+      padding-right: 0.5rem
+    }
+
+    .py-1 {
+      padding-top: 0.25rem;
+      padding-bottom: 0.25rem
+    }
+
+    .pb-20 {
+      padding-bottom: 5rem
+    }
+
+    .pb-6 {
+      padding-bottom: 1.5rem
+    }
+
+    .pb-8 {
+      padding-bottom: 2rem
+    }
+
+    .pt-16 {
+      padding-top: 4rem
+    }
+
+    .pt-2 {
+      padding-top: 0.5rem
+    }
+
+    .pt-32 {
+      padding-top: 8rem
+    }
+
+    .pt-8 {
+      padding-top: 2rem
+    }
+
+    .text-left {
+      text-align: left
+    }
+
+    .text-center {
+      text-align: center
+    }
+
+    .font-display {
+      font-family: Outfit, system-ui, sans-serif
+    }
+
+    .font-sans {
+      font-family: Inter, system-ui, sans-serif
+    }
+
+    .text-2xl {
+      font-size: 1.5rem;
+      line-height: 2rem
+    }
+
+    .text-3xl {
+      font-size: 1.875rem;
+      line-height: 2.25rem
+    }
+
+    .text-4xl {
+      font-size: 2.25rem;
+      line-height: 2.5rem
+    }
+
+    .text-5xl {
+      font-size: 3rem;
+      line-height: 1
+    }
+
+    .text-base {
+      font-size: 1rem;
+      line-height: 1.5rem
+    }
+
+    .text-lg {
+      font-size: 1.125rem;
+      line-height: 1.75rem
+    }
+
+    .text-sm {
+      font-size: 0.875rem;
+      line-height: 1.25rem
+    }
+
+    .text-xl {
+      font-size: 1.25rem;
+      line-height: 1.75rem
+    }
+
+    .text-xs {
+      font-size: 0.75rem;
+      line-height: 1rem
+    }
+
+    .font-bold {
+      font-weight: 700
+    }
+
+    .font-extrabold {
+      font-weight: 800
+    }
+
+    .font-medium {
+      font-weight: 500
+    }
+
+    .font-semibold {
+      font-weight: 600
+    }
+
+    .font-normal {
+      font-weight: 400
+    }
+
+    .leading-relaxed {
+      line-height: 1.625
+    }
+
+    .leading-snug {
+      line-height: 1.375
+    }
+
+    .leading-tight {
+      line-height: 1.25
+    }
+
+    .tracking-tight {
+      letter-spacing: -0.025em
+    }
+
+    .text-brand-dark {
+      --tw-text-opacity: 1;
+      color: rgb(26 26 26 / var(--tw-text-opacity, 1))
+    }
+
+    .text-brand-orange {
+      --tw-text-opacity: 1;
+      color: rgb(255 138 0 / var(--tw-text-opacity, 1))
+    }
+
+    .text-brand-pink {
+      --tw-text-opacity: 1;
+      color: rgb(255 75 114 / var(--tw-text-opacity, 1))
+    }
+
+    .text-brand-yellow {
+      --tw-text-opacity: 1;
+      color: rgb(255 193 7 / var(--tw-text-opacity, 1))
+    }
+
+    .text-gray-300 {
+      --tw-text-opacity: 1;
+      color: rgb(209 213 219 / var(--tw-text-opacity, 1))
+    }
+
+    .text-gray-400 {
+      --tw-text-opacity: 1;
+      color: rgb(156 163 175 / var(--tw-text-opacity, 1))
+    }
+
+    .text-gray-500 {
+      --tw-text-opacity: 1;
+      color: rgb(107 114 128 / var(--tw-text-opacity, 1))
+    }
+
+    .text-gray-600 {
+      --tw-text-opacity: 1;
+      color: rgb(75 85 99 / var(--tw-text-opacity, 1))
+    }
+
+    .text-gray-700 {
+      --tw-text-opacity: 1;
+      color: rgb(55 65 81 / var(--tw-text-opacity, 1))
+    }
+
+    .text-gray-800 {
+      --tw-text-opacity: 1;
+      color: rgb(31 41 55 / var(--tw-text-opacity, 1))
+    }
+
+    .text-gray-900 {
+      --tw-text-opacity: 1;
+      color: rgb(17 24 39 / var(--tw-text-opacity, 1))
+    }
+
+    .text-transparent {
+      color: transparent
+    }
+
+    .text-white {
+      --tw-text-opacity: 1;
+      color: rgb(255 255 255 / var(--tw-text-opacity, 1))
+    }
+
+    .antialiased {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale
+    }
+
+    .opacity-20 {
+      opacity: 0.2
+    }
+
+    .opacity-60 {
+      opacity: 0.6
+    }
+
+    .shadow-2xl {
+      --tw-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+      --tw-shadow-colored: 0 25px 50px -12px var(--tw-shadow-color);
+      box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+    }
+
+    .shadow-inner {
+      --tw-shadow: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+      --tw-shadow-colored: inset 0 2px 4px 0 var(--tw-shadow-color);
+      box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+    }
+
+    .shadow-lg {
+      --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+      --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+      box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+    }
+
+    .shadow-xl {
+      --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+      --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+      box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+    }
+
+    .shadow-md {
+      --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+      --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+      box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+    }
+
+    .shadow-sm {
+      --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+      --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+      box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+    }
+
+    .shadow-orange-100\/50 {
+      --tw-shadow-color: rgb(255 237 213 / 0.5);
+      --tw-shadow: var(--tw-shadow-colored)
+    }
+
+    .shadow-orange-500\/30 {
+      --tw-shadow-color: rgb(249 115 22 / 0.3);
+      --tw-shadow: var(--tw-shadow-colored)
+    }
+
+    .shadow-orange-500\/50 {
+      --tw-shadow-color: rgb(249 115 22 / 0.5);
+      --tw-shadow: var(--tw-shadow-colored)
+    }
+
+    .shadow-red-500\/20 {
+      --tw-shadow-color: rgb(239 68 68 / 0.2);
+      --tw-shadow: var(--tw-shadow-colored)
+    }
+
+    .ring-1 {
+      --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+      --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+      box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)
+    }
+
+    .ring-white\/15 {
+      --tw-ring-color: rgb(255 255 255 / 0.15)
+    }
+
+    .blur-3xl {
+      --tw-blur: blur(64px);
+      filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+    }
+
+    .blur-xl {
+      --tw-blur: blur(24px);
+      filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+    }
+
+    .backdrop-blur-\[2px\] {
+      --tw-backdrop-blur: blur(2px);
+      -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+      backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)
+    }
+
+    .backdrop-blur-md {
+      --tw-backdrop-blur: blur(12px);
+      -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+      backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)
+    }
+
+    .backdrop-blur-sm {
+      --tw-backdrop-blur: blur(4px);
+      -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+      backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)
+    }
+
+    .backdrop-blur-xl {
+      --tw-backdrop-blur: blur(24px);
+      -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+      backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)
+    }
+
+    .transition-all {
+      transition-property: all;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+      transition-duration: 150ms
+    }
+
+    .transition-colors {
+      transition-property: color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;
+      transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+      transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+      transition-duration: 150ms
+    }
+
+    .transition-transform {
+      transition-property: transform;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+      transition-duration: 150ms
+    }
+
+    .duration-300 {
+      transition-duration: 300ms
+    }
+
+    .ease-in-out {
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1)
+    }
+
+    .hover\:-translate-y-1:hover {
+      --tw-translate-y: -0.25rem;
+      transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+    }
+
+    .hover\:scale-105:hover {
+      --tw-scale-x: 1.05;
+      --tw-scale-y: 1.05;
+      transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+    }
+
+    .hover\:scale-110:hover {
+      --tw-scale-x: 1.1;
+      --tw-scale-y: 1.1;
+      transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+    }
+
+    .hover\:bg-\[\#d60045\]:hover {
+      --tw-bg-opacity: 1;
+      background-color: rgb(214 0 69 / var(--tw-bg-opacity, 1))
+    }
+
+    .hover\:bg-brand-orange:hover {
+      --tw-bg-opacity: 1;
+      background-color: rgb(255 138 0 / var(--tw-bg-opacity, 1))
+    }
+
+    .hover\:bg-gray-50:hover {
+      --tw-bg-opacity: 1;
+      background-color: rgb(249 250 251 / var(--tw-bg-opacity, 1))
+    }
+
+    .hover\:bg-gray-800:hover {
+      --tw-bg-opacity: 1;
+      background-color: rgb(31 41 55 / var(--tw-bg-opacity, 1))
+    }
+
+    .hover\:bg-orange-50:hover {
+      --tw-bg-opacity: 1;
+      background-color: rgb(255 247 237 / var(--tw-bg-opacity, 1))
+    }
+
+    .hover\:bg-orange-600:hover {
+      --tw-bg-opacity: 1;
+      background-color: rgb(234 88 12 / var(--tw-bg-opacity, 1))
+    }
+
+    .hover\:from-indigo-900\/50:hover {
+      --tw-gradient-from: rgb(49 46 129 / 0.5) var(--tw-gradient-from-position);
+      --tw-gradient-to: rgb(49 46 129 / 0) var(--tw-gradient-to-position);
+      --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+    }
+
+    .hover\:to-slate-900\/40:hover {
+      --tw-gradient-to: rgb(15 23 42 / 0.4) var(--tw-gradient-to-position)
+    }
+
+    .hover\:text-brand-dark:hover {
+      --tw-text-opacity: 1;
+      color: rgb(26 26 26 / var(--tw-text-opacity, 1))
+    }
+
+    .hover\:text-brand-orange:hover {
+      --tw-text-opacity: 1;
+      color: rgb(255 138 0 / var(--tw-text-opacity, 1))
+    }
+
+    .hover\:text-white:hover {
+      --tw-text-opacity: 1;
+      color: rgb(255 255 255 / var(--tw-text-opacity, 1))
+    }
+
+    .hover\:shadow-lg:hover {
+      --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+      --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+      box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+    }
+
+    .hover\:ring-white\/20:hover {
+      --tw-ring-color: rgb(255 255 255 / 0.2)
+    }
+
+    .group:hover .group-hover\:scale-110 {
+      --tw-scale-x: 1.1;
+      --tw-scale-y: 1.1;
+      transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+    }
+
+    @media (min-width: 640px) {
+      .sm\:w-auto {
+        width: auto
+      }
+
+      .sm\:grid-cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+      }
+
+      .sm\:flex-row {
+        flex-direction: row
+      }
+
+      .sm\:px-6 {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem
+      }
+    }
+
+    @media (min-width: 768px) {
+      .md\:flex {
+        display: flex
+      }
+
+      .md\:hidden {
+        display: none
+      }
+
+      .md\:grid-cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr))
+      }
+
+      .md\:flex-row {
+        flex-direction: row
+      }
+
+      .md\:p-16 {
+        padding: 4rem
+      }
+
+      .md\:text-left {
+        text-align: left
+      }
+
+      .md\:text-3xl {
+        font-size: 1.875rem;
+        line-height: 2.25rem
+      }
+
+      .md\:text-4xl {
+        font-size: 2.25rem;
+        line-height: 2.5rem
+      }
+
+      .md\:text-5xl {
+        font-size: 3rem;
+        line-height: 1
+      }
+
+      .md\:text-7xl {
+        font-size: 4.5rem;
+        line-height: 1
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .lg\:order-1 {
+        order: 1
+      }
+
+      .lg\:order-2 {
+        order: 2
+      }
+
+      .lg\:h-full {
+        height: 100%
+      }
+
+      .lg\:grid-cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+      }
+
+      .lg\:grid-cols-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr))
+      }
+
+      .lg\:px-8 {
+        padding-left: 2rem;
+        padding-right: 2rem
+      }
+
+      .lg\:pb-32 {
+        padding-bottom: 8rem
+      }
+
+      .lg\:pt-48 {
+        padding-top: 12rem
+      }
+    }
+  </style>
+  <style>
+    :is([id*='google_ads_iframe'], [id*='taboola-'], .taboolaHeight, .taboola-placeholder, #top-ad, #credential_picker_container, #credentials-picker-container, #credential_picker_iframe, [id*='google-one-tap-iframe'], #google-one-tap-popup-container, .google-one-tap__module, .google-one-tap-modal-div, #amp_floatingAdDiv, #ez-content-blocker-container) {
+      display: none !important;
+      min-height: 0 !important;
+      height: 0 !important;
+    }
+  </style>
+</head>
+
+<body class="bg-brand-white text-brand-dark font-sans antialiased overflow-x-hidden"
+  bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6Impja2tmYmZtb2ZnYW5lY25ucGZuZGZqaWZuaW1wY2VsIiwiYWRibG9ja2VyU3RhdHVzIjp7IkRJU1BMQVkiOiJlbmFibGVkIiwiRkFDRUJPT0siOiJlbmFibGVkIiwiVFdJVFRFUiI6ImVuYWJsZWQiLCJSRURESVQiOiJlbmFibGVkIiwiUElOVEVSRVNUIjoiZW5hYmxlZCIsIklOU1RBR1JBTSI6ImVuYWJsZWQiLCJUSUtUT0siOiJkaXNhYmxlZCIsIkxJTktFRElOIjoiZW5hYmxlZCIsIkNPTkZJRyI6ImRpc2FibGVkIn0sInZlcnNpb24iOiIyLjAuNDUiLCJzY29yZSI6MjAwNDUwfV0="
+  __processed_19a99fd8-05c9-4142-8749-ccc2aafa3b3f__="true">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-white/70 border-b border-white/20"
+    id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" bis_skin_checked="1">
+      <div class="flex justify-between items-center h-20" bis_skin_checked="1">
+        <div class="flex-shrink-0 flex items-center gap-2" bis_skin_checked="1">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sun"
+            aria-hidden="true" class="lucide lucide-sun text-brand-orange w-8 h-8">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <span
+            class="font-display font-bold text-2xl tracking-tight bg-gradient-to-r from-brand-orange to-brand-pink bg-clip-text text-transparent">Frekao</span>
+        </div>
+        <div class="hidden md:flex items-center space-x-8" bis_skin_checked="1">
+          <a href="#about" class="text-sm font-medium text-gray-700 hover:text-brand-orange transition-colors"
+            data-i18n="nav.about">Nosotros</a>
+          <a href="#flavors" class="text-sm font-medium text-gray-700 hover:text-brand-orange transition-colors"
+            data-i18n="nav.flavors">Sabores</a>
+          <a href="#experience" class="text-sm font-medium text-gray-700 hover:text-brand-orange transition-colors"
+            data-i18n="nav.experience">Experiencia</a>
+          <button id="lang-toggle"
+            class="text-sm font-medium text-gray-500 hover:text-brand-dark transition-colors flex items-center gap-1">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="globe"
+              aria-hidden="true" class="lucide lucide-globe w-4 h-4">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+              <path d="M2 12h20"></path>
+            </svg> <span id="current-lang">ES</span>
+          </button>
+          <a href="https://www.pedidosya.com.do/restaurantes/santo-domingo-este/frekao-6e65b2ab-32e2-4d65-80ca-2e185716fde6-menu"
+            target="_blank"
+            class="bg-brand-orange hover:bg-orange-600 text-white px-6 py-2.5 rounded-full font-medium transition-all transform hover:scale-105 shadow-lg shadow-orange-500/30 flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              data-lucide="shopping-bag" aria-hidden="true" class="lucide lucide-shopping-bag w-4 h-4">
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+              <path d="M3.103 6.034h17.794"></path>
+              <path
+                d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z">
+              </path>
+            </svg>
+            <span data-i18n="nav.order">Pedir Ahora</span>
+          </a>
+        </div>
+        <div class="md:hidden flex items-center gap-4" bis_skin_checked="1">
+          <button type="button" title="lang toggle mobile" id="lang-toggle-mobile"
+            class="text-sm font-medium text-gray-500">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="globe"
+              aria-hidden="true" class="lucide lucide-globe w-5 h-5">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+              <path d="M2 12h20"></path>
+            </svg>
+          </button>
+          <button type="button" title="mobile menu btn" id="mobile-menu-btn"
+            class="text-gray-700 hover:text-brand-orange">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu"
+              aria-hidden="true" class="lucide lucide-menu w-6 h-6">
+              <path d="M4 5h16"></path>
+              <path d="M4 12h16"></path>
+              <path d="M4 19h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-xl border-t border-gray-100 absolute w-full"
+      bis_skin_checked="1">
+      <div class="px-4 pt-2 pb-6 space-y-1" bis_skin_checked="1">
+        <a href="#about"
+          class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-orange hover:bg-orange-50 rounded-xl"
+          data-i18n="nav.about">Nosotros</a>
+        <a href="#flavors"
+          class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-orange hover:bg-orange-50 rounded-xl"
+          data-i18n="nav.flavors">Sabores</a>
+        <a href="#experience"
+          class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-orange hover:bg-orange-50 rounded-xl"
+          data-i18n="nav.experience">Experiencia</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Floating Action Button (Mobile) -->
+  <a href="https://www.pedidosya.com.do/restaurantes/santo-domingo-este/frekao-6e65b2ab-32e2-4d65-80ca-2e185716fde6-menu"
+    target="_blank"
+    class="md:hidden fixed bottom-6 right-6 z-50 bg-brand-orange text-white p-4 rounded-full shadow-2xl shadow-orange-500/50 flex items-center justify-center transform hover:scale-110 transition-transform">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shopping-bag" aria-hidden="true"
+      class="lucide lucide-shopping-bag w-6 h-6">
+      <path d="M16 10a4 4 0 0 1-8 0"></path>
+      <path d="M3.103 6.034h17.794"></path>
+      <path
+        d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z">
+      </path>
+    </svg>
+  </a>
+
+  <!-- Hero Section -->
+  <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+    <div class="absolute inset-0 z-0" bis_skin_checked="1">
+      <div
+        class="absolute top-0 right-0 w-[800px] h-[800px] bg-gradient-to-br from-brand-yellow/30 to-brand-orange/20 rounded-full blur-3xl opacity-60 -translate-y-1/4 translate-x-1/4"
+        bis_skin_checked="1"></div>
+      <div
+        class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-gradient-to-tr from-brand-pink/20 to-transparent rounded-full blur-3xl opacity-60 translate-y-1/4 -translate-x-1/4"
+        bis_skin_checked="1"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center" bis_skin_checked="1">
+      <div class="animate-fade-up" bis_skin_checked="1">
+        <span
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-orange-100 text-brand-orange font-medium text-sm mb-8"
+          data-i18n="hero.badge">Hecho en Santo Domingo Este</span>
+        <h1 class="font-display text-5xl md:text-7xl font-extrabold tracking-tight mb-6 text-gray-900 leading-tight">
+          <span data-i18n="hero.title1">Fresca vibra</span><br>
+          <span class="bg-gradient-to-r from-brand-orange to-brand-pink bg-clip-text text-transparent"
+            data-i18n="hero.title2">en cada mordida</span>
+        </h1>
+        <p class="mt-6 text-xl text-gray-600 max-w-2xl mx-auto mb-10 leading-relaxed" data-i18n="hero.subtitle">Helados
+          artesanales llenos de sabor tropical, frescura y diversión. Una escapada caribeña en una funda.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center" bis_skin_checked="1">
+          <a href="https://www.pedidosya.com.do/restaurantes/santo-domingo-este/frekao-6e65b2ab-32e2-4d65-80ca-2e185716fde6-menu"
+            target="_blank"
+            class="w-full sm:w-auto bg-brand-dark hover:bg-gray-800 text-white px-8 py-4 rounded-full font-semibold transition-all transform hover:-translate-y-1 shadow-xl flex items-center justify-center gap-2 text-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              data-lucide="smartphone" aria-hidden="true" class="lucide lucide-smartphone w-5 h-5">
+              <rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect>
+              <path d="M12 18h.01"></path>
+            </svg>
+            <span data-i18n="hero.cta">Pídelo por PedidosYa</span>
+          </a>
+          <a href="#flavors"
+            class="w-full sm:w-auto bg-white hover:bg-gray-50 text-gray-800 border border-gray-200 px-8 py-4 rounded-full font-medium transition-all hover:-translate-y-1 flex items-center justify-center gap-2 text-lg">
+            <span data-i18n="hero.secondary_cta">Ver Sabores</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              data-lucide="arrow-down" aria-hidden="true" class="lucide lucide-arrow-down w-5 h-5">
+              <path d="M12 5v14"></path>
+              <path d="m19 12-7 7-7-7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" bis_skin_checked="1">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center" bis_skin_checked="1">
+        <div class="order-2 lg:order-1 relative reveal active" bis_skin_checked="1">
+          <div
+            class="aspect-square rounded-3xl overflow-hidden bg-gradient-to-br from-brand-yellow/20 to-brand-orange/20 flex items-center justify-center p-8 relative"
+            bis_skin_checked="1">
+            <!-- Abstract tropical representation -->
+            <div class="absolute inset-0 bg-white/40 backdrop-blur-[2px]" bis_skin_checked="1"></div>
+            <div
+              class="relative w-full h-full border-2 border-white/50 rounded-2xl flex flex-col items-center justify-center text-center p-8 bg-white/30 backdrop-blur-sm shadow-xl"
+              bis_skin_checked="1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                data-lucide="palmtree" aria-hidden="true"
+                class="lucide lucide-palmtree w-20 h-20 text-brand-orange mb-6">
+                <path d="M13 8c0-2.76-2.46-5-5.5-5S2 5.24 2 8h2l1-1 1 1h4"></path>
+                <path d="M13 7.14A5.82 5.82 0 0 1 16.5 6c3.04 0 5.5 2.24 5.5 5h-3l-1-1-1 1h-3"></path>
+                <path
+                  d="M5.89 9.71c-2.15 2.15-2.3 5.47-.35 7.43l4.24-4.25.7-.7.71-.71 2.12-2.12c-1.95-1.96-5.27-1.8-7.42.35">
+                </path>
+                <path d="M11 15.5c.5 2.5-.17 4.5-1 6.5h4c2-5.5-.5-12-1-14"></path>
+              </svg>
+              <h3 class="font-display text-2xl font-bold text-gray-800 mb-2">100% Fresco</h3>
+              <p class="text-gray-600 font-medium">Sabor auténtico del Caribe</p>
+            </div>
+          </div>
+          <!-- Decorational elements -->
+          <div class="absolute -bottom-6 -left-6 w-24 h-24 bg-brand-pink/20 rounded-full blur-xl" bis_skin_checked="1">
+          </div>
+          <div class="absolute -top-6 -right-6 w-32 h-32 bg-brand-yellow/20 rounded-full blur-xl" bis_skin_checked="1">
+          </div>
+        </div>
+        <div class="order-1 lg:order-2 reveal active" bis_skin_checked="1">
+          <h2 class="font-display text-3xl md:text-4xl font-bold mb-6 text-gray-900" data-i18n="about.title">Nuestra
+            Esencia</h2>
+          <p class="text-lg text-gray-600 mb-6 leading-relaxed" data-i18n="about.p1">Frekao nace en el corazón de Santo
+            Domingo Este con una misión simple: transformar el clásico helado en funda en una experiencia premium y
+            divertida.</p>
+          <p class="text-lg text-gray-600 mb-8 leading-relaxed" data-i18n="about.p2">Utilizamos ingredientes frescos y
+            combinaciones creativas para darte ese toque tropical y vibrante que necesitas en tu día. No es solo un
+            postre, es una actitud.</p>
+          <div class="grid grid-cols-2 gap-6" bis_skin_checked="1">
+            <div class="flex items-start gap-3" bis_skin_checked="1">
+              <div class="p-2 bg-orange-100 text-brand-orange rounded-xl" bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="droplets" aria-hidden="true" class="lucide lucide-droplets w-6 h-6">
+                  <path
+                    d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z">
+                  </path>
+                  <path
+                    d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97">
+                  </path>
+                </svg>
+              </div>
+              <div bis_skin_checked="1">
+                <h4 class="font-bold text-gray-900" data-i18n="about.f1.title">Refrescante</h4>
+                <p class="text-sm text-gray-500" data-i18n="about.f1.desc">Perfecto para el calor</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3" bis_skin_checked="1">
+              <div class="p-2 bg-pink-100 text-brand-pink rounded-xl" bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="heart" aria-hidden="true" class="lucide lucide-heart w-6 h-6">
+                  <path
+                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
+                  </path>
+                </svg>
+              </div>
+              <div bis_skin_checked="1">
+                <h4 class="font-bold text-gray-900" data-i18n="about.f2.title">Artesanal</h4>
+                <p class="text-sm text-gray-500" data-i18n="about.f2.desc">Hecho con amor</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flavors Section -->
+  <section id="flavors" class="py-24 bg-gray-50 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" bis_skin_checked="1">
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal active" bis_skin_checked="1">
+        <h2 class="font-display text-4xl font-bold mb-4 text-gray-900" data-i18n="flavors.title">Nuestros Sabores</h2>
+        <p class="text-lg text-gray-600" data-i18n="flavors.subtitle">Descubre el menú diseñado para cada tipo de
+          antojo.</p>
+      </div>
+
+      <!-- Dynamic Flavors Container -->
+      <div id="flavors-container" class="space-y-20" bis_skin_checked="1">
+        <div class="reveal" bis_skin_checked="1">
+          <div class="flex items-center gap-4 mb-8" bis_skin_checked="1">
+            <div class="p-3 bg-orange-100 text-brand-orange rounded-2xl" bis_skin_checked="1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                data-lucide="citrus" aria-hidden="true" class="lucide lucide-citrus w-6 h-6">
+                <path d="M21.66 17.67a1.08 1.08 0 0 1-.04 1.6A12 12 0 0 1 4.73 2.38a1.1 1.1 0 0 1 1.61-.04z"></path>
+                <path d="M19.65 15.66A8 8 0 0 1 8.35 4.34"></path>
+                <path d="m14 10-5.5 5.5"></path>
+                <path d="M14 17.85V10H6.15"></path>
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-gray-900">Frutales</h3>
+            <div class="h-px bg-gray-200 flex-grow ml-4" bis_skin_checked="1"></div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" bis_skin_checked="1">
+
+            <div
+              class="flavor-card bg-white rounded-2xl p-6 border border-gray-100 flex flex-col items-center text-center group cursor-pointer"
+              bis_skin_checked="1">
+              <div
+                class="w-24 h-24 rounded-full bg-orange-100 mb-6 flex items-center justify-center relative overflow-hidden transition-transform group-hover:scale-110"
+                bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="ice-cream" aria-hidden="true"
+                  class="lucide lucide-ice-cream w-10 h-10 text-brand-orange absolute">
+                  <path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11"></path>
+                  <path d="M17 7A5 5 0 0 0 7 7"></path>
+                  <path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4"></path>
+                </svg>
+              </div>
+              <h4 class="font-bold text-gray-900 mb-2">Chinola Fresh Creamy</h4>
+              <p class="text-sm text-gray-500">Acidez perfecta y cremosidad tropical</p>
+            </div>
+
+            <div
+              class="flavor-card bg-white rounded-2xl p-6 border border-gray-100 flex flex-col items-center text-center group cursor-pointer"
+              bis_skin_checked="1">
+              <div
+                class="w-24 h-24 rounded-full bg-orange-100 mb-6 flex items-center justify-center relative overflow-hidden transition-transform group-hover:scale-110"
+                bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="ice-cream" aria-hidden="true"
+                  class="lucide lucide-ice-cream w-10 h-10 text-brand-orange absolute">
+                  <path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11"></path>
+                  <path d="M17 7A5 5 0 0 0 7 7"></path>
+                  <path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4"></path>
+                </svg>
+              </div>
+              <h4 class="font-bold text-gray-900 mb-2">Fresa Wave Kiss</h4>
+              <p class="text-sm text-gray-500">Ola dulce de fresas naturales</p>
+            </div>
+
+            <div
+              class="flavor-card bg-white rounded-2xl p-6 border border-gray-100 flex flex-col items-center text-center group cursor-pointer"
+              bis_skin_checked="1">
+              <div
+                class="w-24 h-24 rounded-full bg-orange-100 mb-6 flex items-center justify-center relative overflow-hidden transition-transform group-hover:scale-110"
+                bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="ice-cream" aria-hidden="true"
+                  class="lucide lucide-ice-cream w-10 h-10 text-brand-orange absolute">
+                  <path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11"></path>
+                  <path d="M17 7A5 5 0 0 0 7 7"></path>
+                  <path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4"></path>
+                </svg>
+              </div>
+              <h4 class="font-bold text-gray-900 mb-2">Coco Chill Vibes</h4>
+              <p class="text-sm text-gray-500">Refrescante brisa de coco</p>
+            </div>
+
+            <div
+              class="flavor-card bg-white rounded-2xl p-6 border border-gray-100 flex flex-col items-center text-center group cursor-pointer"
+              bis_skin_checked="1">
+              <div
+                class="w-24 h-24 rounded-full bg-orange-100 mb-6 flex items-center justify-center relative overflow-hidden transition-transform group-hover:scale-110"
+                bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="ice-cream" aria-hidden="true"
+                  class="lucide lucide-ice-cream w-10 h-10 text-brand-orange absolute">
+                  <path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11"></path>
+                  <path d="M17 7A5 5 0 0 0 7 7"></path>
+                  <path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4"></path>
+                </svg>
+              </div>
+              <h4 class="font-bold text-gray-900 mb-2">Mango Sunset Dream</h4>
+              <p class="text-sm text-gray-500">El dulce sabor de una tarde de verano</p>
+            </div>
+
+          </div>
+        </div>
+        <div class="reveal" bis_skin_checked="1">
+          <div class="flex items-center gap-4 mb-8" bis_skin_checked="1">
+            <div class="p-3 bg-pink-100 text-brand-pink rounded-2xl" bis_skin_checked="1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                data-lucide="cookie" aria-hidden="true" class="lucide lucide-cookie w-6 h-6">
+                <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"></path>
+                <path d="M8.5 8.5v.01"></path>
+                <path d="M16 15.5v.01"></path>
+                <path d="M12 12v.01"></path>
+                <path d="M11 17v.01"></path>
+                <path d="M7 14v.01"></path>
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-gray-900">Postres</h3>
+            <div class="h-px bg-gray-200 flex-grow ml-4" bis_skin_checked="1"></div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" bis_skin_checked="1">
+
+            <div
+              class="flavor-card bg-white rounded-2xl p-6 border border-gray-100 flex flex-col items-center text-center group cursor-pointer"
+              bis_skin_checked="1">
+              <div
+                class="w-24 h-24 rounded-full bg-pink-100 mb-6 flex items-center justify-center relative overflow-hidden transition-transform group-hover:scale-110"
+                bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="ice-cream" aria-hidden="true"
+                  class="lucide lucide-ice-cream w-10 h-10 text-brand-pink absolute">
+                  <path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11"></path>
+                  <path d="M17 7A5 5 0 0 0 7 7"></path>
+                  <path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4"></path>
+                </svg>
+              </div>
+              <h4 class="font-bold text-gray-900 mb-2">Oreo Cream Dream</h4>
+              <p class="text-sm text-gray-500">Clásica galleta en su versión más fresca</p>
+            </div>
+
+            <div
+              class="flavor-card bg-white rounded-2xl p-6 border border-gray-100 flex flex-col items-center text-center group cursor-pointer"
+              bis_skin_checked="1">
+              <div
+                class="w-24 h-24 rounded-full bg-pink-100 mb-6 flex items-center justify-center relative overflow-hidden transition-transform group-hover:scale-110"
+                bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="ice-cream" aria-hidden="true"
+                  class="lucide lucide-ice-cream w-10 h-10 text-brand-pink absolute">
+                  <path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11"></path>
+                  <path d="M17 7A5 5 0 0 0 7 7"></path>
+                  <path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4"></path>
+                </svg>
+              </div>
+              <h4 class="font-bold text-gray-900 mb-2">Vanilla Sweet Wave</h4>
+              <p class="text-sm text-gray-500">Vainilla suave como la seda</p>
+            </div>
+
+            <div
+              class="flavor-card bg-white rounded-2xl p-6 border border-gray-100 flex flex-col items-center text-center group cursor-pointer"
+              bis_skin_checked="1">
+              <div
+                class="w-24 h-24 rounded-full bg-pink-100 mb-6 flex items-center justify-center relative overflow-hidden transition-transform group-hover:scale-110"
+                bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="ice-cream" aria-hidden="true"
+                  class="lucide lucide-ice-cream w-10 h-10 text-brand-pink absolute">
+                  <path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11"></path>
+                  <path d="M17 7A5 5 0 0 0 7 7"></path>
+                  <path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4"></path>
+                </svg>
+              </div>
+              <h4 class="font-bold text-gray-900 mb-2">Coffee Island Rush</h4>
+              <p class="text-sm text-gray-500">El boost de energía que necesitas</p>
+            </div>
+
+            <div
+              class="flavor-card bg-white rounded-2xl p-6 border border-gray-100 flex flex-col items-center text-center group cursor-pointer"
+              bis_skin_checked="1">
+              <div
+                class="w-24 h-24 rounded-full bg-pink-100 mb-6 flex items-center justify-center relative overflow-hidden transition-transform group-hover:scale-110"
+                bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="ice-cream" aria-hidden="true"
+                  class="lucide lucide-ice-cream w-10 h-10 text-brand-pink absolute">
+                  <path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11"></path>
+                  <path d="M17 7A5 5 0 0 0 7 7"></path>
+                  <path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4"></path>
+                </svg>
+              </div>
+              <h4 class="font-bold text-gray-900 mb-2">Milky Sweet Dream</h4>
+              <p class="text-sm text-gray-500">Puro dulce de leche dominicano</p>
+            </div>
+
+          </div>
+        </div>
+        <div class="reveal" bis_skin_checked="1">
+          <div class="flex items-center gap-4 mb-8" bis_skin_checked="1">
+            <div class="p-3 bg-yellow-100 text-brand-yellow rounded-2xl" bis_skin_checked="1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                data-lucide="glass-water" aria-hidden="true" class="lucide lucide-glass-water w-6 h-6">
+                <path
+                  d="M5.116 4.104A1 1 0 0 1 6.11 3h11.78a1 1 0 0 1 .994 1.105L17.19 20.21A2 2 0 0 1 15.2 22H8.8a2 2 0 0 1-2-1.79z">
+                </path>
+                <path d="M6 12a5 5 0 0 1 6 0 5 5 0 0 0 6 0"></path>
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-gray-900">Con Piquete (Alcohol)</h3>
+            <div class="h-px bg-gray-200 flex-grow ml-4" bis_skin_checked="1"></div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" bis_skin_checked="1">
+
+            <div
+              class="flavor-card bg-white rounded-2xl p-6 border border-gray-100 flex flex-col items-center text-center group cursor-pointer"
+              bis_skin_checked="1">
+              <div
+                class="w-24 h-24 rounded-full bg-yellow-100 mb-6 flex items-center justify-center relative overflow-hidden transition-transform group-hover:scale-110"
+                bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="ice-cream" aria-hidden="true"
+                  class="lucide lucide-ice-cream w-10 h-10 text-brand-yellow absolute">
+                  <path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11"></path>
+                  <path d="M17 7A5 5 0 0 0 7 7"></path>
+                  <path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4"></path>
+                </svg>
+              </div>
+              <h4 class="font-bold text-gray-900 mb-2">Piña Colada</h4>
+              <p class="text-sm text-gray-500">Directo a la playa en un bocado</p>
+            </div>
+
+            <div
+              class="flavor-card bg-white rounded-2xl p-6 border border-gray-100 flex flex-col items-center text-center group cursor-pointer"
+              bis_skin_checked="1">
+              <div
+                class="w-24 h-24 rounded-full bg-yellow-100 mb-6 flex items-center justify-center relative overflow-hidden transition-transform group-hover:scale-110"
+                bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="ice-cream" aria-hidden="true"
+                  class="lucide lucide-ice-cream w-10 h-10 text-brand-yellow absolute">
+                  <path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11"></path>
+                  <path d="M17 7A5 5 0 0 0 7 7"></path>
+                  <path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4"></path>
+                </svg>
+              </div>
+              <h4 class="font-bold text-gray-900 mb-2">Mojito</h4>
+              <p class="text-sm text-gray-500">Menta, limón y un toque mágico</p>
+            </div>
+
+            <div
+              class="flavor-card bg-white rounded-2xl p-6 border border-gray-100 flex flex-col items-center text-center group cursor-pointer"
+              bis_skin_checked="1">
+              <div
+                class="w-24 h-24 rounded-full bg-yellow-100 mb-6 flex items-center justify-center relative overflow-hidden transition-transform group-hover:scale-110"
+                bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="ice-cream" aria-hidden="true"
+                  class="lucide lucide-ice-cream w-10 h-10 text-brand-yellow absolute">
+                  <path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11"></path>
+                  <path d="M17 7A5 5 0 0 0 7 7"></path>
+                  <path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4"></path>
+                </svg>
+              </div>
+              <h4 class="font-bold text-gray-900 mb-2">Sangría</h4>
+              <p class="text-sm text-gray-500">Fiesta y frescura garantizada</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="py-24 relative overflow-hidden bg-brand-dark text-white">
+    <div
+      class="absolute inset-0 opacity-20 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9IiNmZmYiLz48L3N2Zz4=')]"
+      bis_skin_checked="1"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" bis_skin_checked="1">
+      <div class="flex flex-col items-center text-center max-w-3xl mx-auto reveal active" bis_skin_checked="1">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sun-dim"
+          aria-hidden="true" class="lucide lucide-sun-dim w-16 h-16 text-brand-yellow mb-6">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 4h.01"></path>
+          <path d="M20 12h.01"></path>
+          <path d="M12 20h.01"></path>
+          <path d="M4 12h.01"></path>
+          <path d="M17.657 6.343h.01"></path>
+          <path d="M17.657 17.657h.01"></path>
+          <path d="M6.343 17.657h.01"></path>
+          <path d="M6.343 6.343h.01"></path>
+        </svg>
+        <h2 class="font-display text-4xl md:text-5xl font-bold mb-6" data-i18n="experience.title">El Efecto Frekao</h2>
+        <p class="text-xl text-gray-300 mb-10 leading-relaxed" data-i18n="experience.desc">Muerdes la esquina, sientes
+          la textura suave, y de repente estás en una playa al atardecer. Es frescura, es alegría, es la desconexión
+          tropical que tu rutina necesita.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full mt-8" bis_skin_checked="1">
+          <div class="p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10" bis_skin_checked="1">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zap"
+              aria-hidden="true" class="lucide lucide-zap w-8 h-8 text-brand-orange mx-auto mb-4">
+              <path
+                d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z">
+              </path>
+            </svg>
+            <h3 class="font-bold text-lg mb-2" data-i18n="experience.b1.title">Energía</h3>
+            <p class="text-sm text-gray-400" data-i18n="experience.b1.desc">Un boost tropical</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10" bis_skin_checked="1">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="smile"
+              aria-hidden="true" class="lucide lucide-smile w-8 h-8 text-brand-yellow mx-auto mb-4">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+              <line x1="9" x2="9.01" y1="9" y2="9"></line>
+              <line x1="15" x2="15.01" y1="9" y2="9"></line>
+            </svg>
+            <h3 class="font-bold text-lg mb-2" data-i18n="experience.b2.title">Felicidad</h3>
+            <p class="text-sm text-gray-400" data-i18n="experience.b2.desc">Sonrisas aseguradas</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10" bis_skin_checked="1">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="camera"
+              aria-hidden="true" class="lucide lucide-camera w-8 h-8 text-brand-pink mx-auto mb-4">
+              <path
+                d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z">
+              </path>
+              <circle cx="12" cy="13" r="3"></circle>
+            </svg>
+            <h3 class="font-bold text-lg mb-2" data-i18n="experience.b3.title">Insta-Ready</h3>
+            <p class="text-sm text-gray-400" data-i18n="experience.b3.desc">Estética impecable</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="py-24 bg-white relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal active" bis_skin_checked="1">
+      <div class="flex justify-center gap-1 mb-6" bis_skin_checked="1">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="star"
+          aria-hidden="true" class="lucide lucide-star w-6 h-6 fill-brand-yellow text-brand-yellow">
+          <path
+            d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+          </path>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="star"
+          aria-hidden="true" class="lucide lucide-star w-6 h-6 fill-brand-yellow text-brand-yellow">
+          <path
+            d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+          </path>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="star"
+          aria-hidden="true" class="lucide lucide-star w-6 h-6 fill-brand-yellow text-brand-yellow">
+          <path
+            d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+          </path>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="star"
+          aria-hidden="true" class="lucide lucide-star w-6 h-6 fill-brand-yellow text-brand-yellow">
+          <path
+            d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+          </path>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="star"
+          aria-hidden="true" class="lucide lucide-star w-6 h-6 fill-brand-yellow text-brand-yellow">
+          <path
+            d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+          </path>
+        </svg>
+      </div>
+      <blockquote class="text-2xl md:text-3xl font-display font-medium text-gray-900 leading-snug mb-8">
+        "Buen servicio y buen sabor de helados. El mejor es el de chinola"
+      </blockquote>
+      <div class="flex items-center justify-center gap-4" bis_skin_checked="1">
+        <div
+          class="w-12 h-12 bg-gradient-to-tr from-brand-orange to-brand-pink rounded-full flex items-center justify-center text-white font-bold text-lg"
+          bis_skin_checked="1">C</div>
+        <div class="text-left" bis_skin_checked="1">
+          <div class="font-bold text-gray-900" bis_skin_checked="1">Cliente Feliz</div>
+          <div class="text-sm text-gray-500" bis_skin_checked="1">Santo Domingo Este</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA & Contact Section -->
+  <section class="py-24 bg-gradient-to-br from-orange-50 to-pink-50 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" bis_skin_checked="1">
+      <div
+        class="bg-white rounded-[2.5rem] p-8 md:p-16 shadow-2xl shadow-orange-100/50 reveal border border-white active"
+        bis_skin_checked="1">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center" bis_skin_checked="1">
+          <div bis_skin_checked="1">
+            <h2 class="font-display text-4xl font-bold mb-4 text-gray-900" data-i18n="cta.title">¿Antojo activado?</h2>
+            <p class="text-lg text-gray-600 mb-8" data-i18n="cta.subtitle">Llevamos el Caribe a tu puerta. Pide ahora y
+              disfruta la experiencia Frekao.</p>
+
+            <a href="https://www.pedidosya.com.do/restaurantes/santo-domingo-este/frekao-6e65b2ab-32e2-4d65-80ca-2e185716fde6-menu"
+              target="_blank"
+              class="inline-flex items-center gap-3 bg-[#FA0050] hover:bg-[#d60045] text-white px-8 py-4 rounded-2xl font-bold transition-transform transform hover:-translate-y-1 shadow-xl shadow-red-500/20 text-lg w-full sm:w-auto justify-center mb-10">
+              <!-- PedidosYa uses red/pink brand color commonly -->
+              <i data-lucide="motorcycle" class="w-6 h-6"></i>
+              <span data-i18n="cta.button">Pedir por PedidosYa</span>
+            </a>
+
+            <div class="space-y-4" bis_skin_checked="1">
+              <div class="flex items-center gap-4 text-gray-700" bis_skin_checked="1">
+                <div
+                  class="w-10 h-10 rounded-full bg-orange-100 flex items-center justify-center text-brand-orange shrink-0"
+                  bis_skin_checked="1">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    data-lucide="phone" aria-hidden="true" class="lucide lucide-phone w-5 h-5">
+                    <path
+                      d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                    </path>
+                  </svg>
+                </div>
+                <a rel="noopener noreferrer" target="_blank" href="https://wa.me/18494490060" class="font-medium text-lg">(849)
+                  449-0060</a>
+              </div>
+              <div class="flex items-center gap-4 text-gray-700" bis_skin_checked="1">
+                <div
+                  class="w-10 h-10 rounded-full bg-orange-100 flex items-center justify-center text-brand-orange shrink-0"
+                  bis_skin_checked="1">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    data-lucide="map-pin" aria-hidden="true" class="lucide lucide-map-pin w-5 h-5">
+                    <path
+                      d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                    </path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <span class="font-medium">Santo Domingo Este, República Dominicana</span>
+              </div>
+            </div>
+          </div>
+          <div
+            class="relative h-64 lg:h-full min-h-[300px] rounded-3xl overflow-hidden shadow-inner border border-gray-100 bg-gray-200"
+            bis_skin_checked="1">
+            <!-- Map Placeholder / Embed -->
+            <div class="absolute inset-0 flex items-center justify-center bg-gray-100 text-gray-400 flex-col gap-2"
+              bis_skin_checked="1">
+              <iframe title="Mapa de ubicación de Frekao" class="absolute inset-0 w-full h-full border-0"
+                src="https://maps.google.com/maps?q=Frekao%20Santo%20Domingo%20Este&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                aria-label="Mapa de ubicación de Frekao en Santo Domingo Este">
+              </iframe>
+
+              <a href="https://www.google.com/maps/search/?api=1&query=Frekao%20Santo%20Domingo%20Este" target="_blank"
+                rel="noopener noreferrer"
+                class="absolute bottom-4 right-4 z-10 inline-flex items-center gap-2 bg-brand-dark hover:bg-gray-800 text-white px-4 py-2 rounded-full font-medium transition-all shadow-lg text-sm">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  data-lucide="navigation" aria-hidden="true" class="lucide lucide-navigation w-4 h-4">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                </svg>
+                <span>Abrir en Google Maps</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-brand-dark text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 lg:gap-8 text-center lg:text-left">
+  
+        <!-- Brand -->
+        <div class="flex items-center justify-center lg:justify-start gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="w-8 h-8 text-brand-orange">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <span class="font-display font-bold text-2xl">Frekao</span>
+        </div>
+  
+        <!-- Text -->
+        <p class="text-gray-400 text-base lg:text-lg leading-relaxed">
+          Frescura, sabor y vibras caribeñas.
+        </p>
+  
+        <!-- Social -->
+        <div class="flex flex-wrap items-center justify-center lg:justify-end gap-3">
+          <a href="https://www.instagram.com/frekao.rd" target="_blank" rel="noopener noreferrer"
+            aria-label="Abrir Instagram de Frekao"
+            class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-pink-100 text-brand-pink hover:scale-105 transition-all shadow-sm min-w-[170px]">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.5" r="1"></circle>
+            </svg>
+            <span class="text-sm font-medium">Instagram</span>
+          </a>
+  
+          <a href="https://wa.me/18494490060" target="_blank" rel="noopener noreferrer"
+            aria-label="Abrir WhatsApp de Frekao"
+            class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-green-100 text-green-600 hover:scale-105 transition-all shadow-sm min-w-[170px]">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="currentColor" class="w-5 h-5 flex-shrink-0"
+              aria-hidden="true" stroke="currentColor" stroke-width="0.5">
+              <path class="w-5 h-5 flex-shrink-0 translate-x-[2.5px]"
+                d="M19.11 17.21c-.28-.14-1.64-.81-1.89-.9-.25-.09-.43-.14-.61.14-.18.28-.7.9-.86 1.08-.16.18-.31.21-.59.07-.28-.14-1.16-.43-2.21-1.36-.82-.73-1.37-1.63-1.53-1.91-.16-.28-.02-.43.12-.57.13-.13.28-.34.42-.51.14-.17.18-.28.28-.47.09-.18.05-.35-.02-.49-.07-.14-.61-1.48-.84-2.03-.22-.52-.44-.45-.61-.46h-.52c-.18 0-.47.07-.71.35-.25.28-.95.93-.95 2.27s.97 2.63 1.11 2.82c.14.18 1.9 2.9 4.6 4.06.64.28 1.14.45 1.53.57.64.2 1.22.17 1.68.1.51-.08 1.64-.67 1.87-1.32.23-.65.23-1.2.16-1.32-.07-.12-.25-.19-.53-.33z">
+              </path>
+              <path
+                d="M16.02 3.2c-7.05 0-12.78 5.7-12.78 12.72 0 2.24.59 4.42 1.72 6.34L3.13 28.8l6.71-1.75a12.86 12.86 0 0 0 6.18 1.57h.01c7.04 0 12.77-5.71 12.77-12.73 0-3.4-1.33-6.6-3.74-9.01A12.7 12.7 0 0 0 16.02 3.2zm0 23.27h-.01a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-3.98 1.04 1.06-3.87-.25-.4a10.53 10.53 0 0 1-1.64-5.62c0-5.85 4.8-10.61 10.7-10.61 2.85 0 5.52 1.1 7.54 3.11a10.53 10.53 0 0 1 3.14 7.5c0 5.85-4.8 10.61-10.71 10.61z">
+              </path>
+            </svg>
+            <span class="text-sm font-medium">WhatsApp</span>
+          </a>
+        </div>
+  
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="data.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+
+</html>
