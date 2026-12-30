@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/synko/privacy", "destination": "/synko/privacy.html" }
+  ]
+}
